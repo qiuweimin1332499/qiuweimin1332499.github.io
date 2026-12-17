@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weimin Qiu</title>
+  <meta name="author" content="Weimin Qiu">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Lato', Verdana, Helvetica, sans-serif;
+      font-size: 14px;
+      background-color: #ffffff;
+      color: #222;
+      margin: 0;
+    }
+    a {
+      color: #1772d0;
+      text-decoration: none;
+    }
+    a:focus, a:hover {
+      color: #f09228;
+      text-decoration: none;
+    }
+    strong { font-weight: 700; }
+    h2 {
+      font-size: 22px;
+      font-weight: 400;
+      margin: 0;
+    }
+    .papertitle {
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .name {
+      font-size: 32px;
+      font-weight: 400;
+      text-align: center;
+      margin: 0 0 20px 0;
+    }
+    table.main {
+      width: 100%;
+      max-width: 800px;
+      border: 0;
+      border-spacing: 0;
+      border-collapse: separate;
+      margin: 0 auto;
+    }
+    table.inner {
+      width: 100%;
+      border: 0;
+      border-spacing: 0;
+      border-collapse: separate;
+    }
+    td { vertical-align: middle; }
+    .intro td { padding: 2.5%; }
+    .section-head td { padding: 20px 20px 0 20px; }
+    .pub td { padding: 20px; }
+    .pub td.thumb { width: 25%; }
+    .pub td.desc { width: 75%; }
+    .profile-photo {
+      width: 100%;
+      max-width: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      aspect-ratio: 1 / 1;
+    }
+    .thumb img {
+      width: 160px;
+      max-width: 100%;
+      height: auto;
+      display: block;
+      background: #eee;
+    }
+    .links { text-align: center; }
+    .notice {
+      background-color: #ffffd0;
+      padding: 10px 14px;
+      border-left: 3px solid #f09228;
+    }
+    .footer td {
+      padding: 0 20px 20px 20px;
+      text-align: right;
+      font-size: small;
+      color: #777;
+    }
+    @media (max-width: 600px) {
+      .intro td, .pub td { display: block; width: 100% !important; box-sizing: border-box; }
+      .profile-photo { max-width: 180px; display: block; margin: 0 auto; }
+      .thumb img { margin: 0 auto; }
+    }
+  </style>
+</head>
+<body>
+  <table class="main">
+    <tr><td>
+
+      <!-- ===== Intro ===== -->
+      <table class="inner intro">
+        <tr>
+          <td style="width:63%">
+            <p class="name">Weimin Qiu</p>
+            <p>
+              I am a PhD candidate at <a href="https://www.ucmerced.edu/">UC Merced</a>,
+              advised by Prof. <a href="https://www.mengtang.org/">Meng Tang</a>.
+            </p>
+            <p>
+              If you find my work interesting, feel free to send me an email.
+            </p>
+            <p class="notice">
+              <strong>I am actively seeking research internship opportunities throughout 2027</strong>
+              (Spring, Summer, and Fall).
+            </p>
+            <p class="links">
+              <a href="mailto:wqiu5@ucmerced.edu">Email</a> &nbsp;/&nbsp;
+              <a href="Resume.pdf">CV</a> &nbsp;/&nbsp;
+              <a href="https://scholar.google.com/citations?user=dhc_r6EAAAAJ&hl=en">Scholar</a> &nbsp;/&nbsp;
+              <a href="https://github.com/qiuweimin1332499">GitHub</a>
+            </p>
+          </td>
+          <td style="width:37%; max-width:37%">
+            <a href="images/qwm.png"><img class="profile-photo" src="images/qwm.png" alt="Photo of Weimin Qiu"></a>
+          </td>
+        </tr>
+      </table>
+
+      <!-- ===== Research ===== -->
+      <table class="inner section-head">
+        <tr>
+          <td>
+            <h2>Research</h2>
+            <p>
+              My research focuses on generative visual reasoning, RL post-training and 3D understanding. 
+              Much of my work studies instrinsic signals in diffusion models that can be used to guide and
+              finetune visual generation and reasoning. I also have active research on code-to-video generation.
+            </p>
+          </td>
+        </tr>
+      </table>
+
+      <!-- ===== Publications ===== -->
+      <table class="inner pub">
+
+        <tr>
+          <td class="thumb">
+            <img src="images/selfconsistency_video.jpg" alt="Self-Consistency for Diffusion-based Video Reasoning">
+          </td>
+          <td class="desc">
+            <a href="https://arxiv.org/abs/2609.36826">
+              <span class="papertitle">Learning via Self-Consistency for Diffusion-based Video Reasoning</span>
+            </a>
+            <br>
+            Zhenghao Ni, <strong>Weimin Qiu</strong>, Meng Tang
+            <br>
+            <em>arXiv</em>, 2026
+            <br>
+            <a href="https://arxiv.org/abs/2609.36826">arXiv</a>
+            <p>
+              Self-consistency across samples serves as a label-free training signal for video diffusion models,
+              through consensus distillation (SC-FT) and consensus rewards (SC-RL), so a single generation
+              matches the benefit of multiple rollouts.
+            </p>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="thumb">
+            <img src="images/selfcross_ijcv.jpg" alt="Self-Cross Diffusion Guidance and Reward">
+          </td>
+          <td class="desc">
+            <a href="https://link.springer.com/article/10.1007/s11263-026-02947-4">
+              <span class="papertitle">Diversifying Similar Subjects for Text-to-image Synthesis with Self-Cross Diffusion Guidance and Reward</span>
+            </a>
+            <br>
+            <!-- TODO: verify author list -->
+            <strong>Weimin Qiu</strong>, Jieke Wang, Meng Tang
+            <br>
+            <em>IJCV</em>, 2026
+            <br>
+            <a href="https://link.springer.com/article/10.1007/s11263-026-02947-4">paper</a>
+            <p>
+              We use diffusion attention maps to segment instances of the same category during generation,
+              apply guidance between instances to increase subject diversity, and adapt it as a reward for
+              RL post-training, with no extra cost at inference time.
+            </p>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="thumb">
+            <img src="images/selfcross_cvpr.jpg" alt="Self-Cross Diffusion Guidance">
+          </td>
+          <td class="desc">
+            <a href="https://selfcross-guidance.github.io/">
+              <span class="papertitle">Self-Cross Diffusion Guidance for Image Synthesis of Similar Subjects</span>
+            </a>
+            <br>
+            <!-- TODO: verify author list -->
+            <strong>Weimin Qiu</strong>, Jieke Wang, Meng Tang
+            <br>
+            <em>CVPR</em>, 2025
+            <br>
+            <a href="https://selfcross-guidance.github.io/">project page</a>
+            <p>
+              A training-free guidance that penalizes overlap between cross-attention maps and the aggregated
+              self-attention map, removing subject mixing more effectively than methods that use
+              self-attention or cross-attention alone.
+            </p>
+          </td>
+        </tr>
+
+      </table>
+
+      <!-- ===== Footer ===== -->
+      <table class="inner footer">
+        <tr>
+          <td>
+            <br>
+            Website template from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a>.
+          </td>
+        </tr>
+      </table>
+
+    </td></tr>
+  </table>
+</body>
+</html>
